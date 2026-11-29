@@ -96,11 +96,11 @@ tar_prune_list()
 \seealso{
 tar_prune
 
-Other clean: 
-\code{\link{tar_delete}()},
-\code{\link{tar_destroy}()},
-\code{\link{tar_invalidate}()},
-\code{\link{tar_prune}()},
-\code{\link{tar_unversion}()}
+Other clean:
+\code{\link[=tar_delete]{tar_delete()}},
+\code{\link[=tar_destroy]{tar_destroy()}},
+\code{\link[=tar_invalidate]{tar_invalidate()}},
+\code{\link[=tar_prune]{tar_prune()}},
+\code{\link[=tar_unversion]{tar_unversion()}}
 }
 \concept{clean}

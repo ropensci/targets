@@ -67,10 +67,10 @@ tar_objects(starts_with("x")) # see also any_of()
 }
 }
 \seealso{
-Other storage: 
-\code{\link{tar_format}()},
-\code{\link{tar_load}()},
-\code{\link{tar_load_everything}()},
-\code{\link{tar_read}()}
+Other storage:
+\code{\link[=tar_format]{tar_format()}},
+\code{\link[=tar_load]{tar_load()}},
+\code{\link[=tar_load_everything]{tar_load_everything()}},
+\code{\link[=tar_read]{tar_read()}}
 }
 \concept{storage}

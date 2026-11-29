@@ -161,10 +161,10 @@ tar_read_raw("x")
 }
 }
 \seealso{
-Other storage: 
-\code{\link{tar_format}()},
-\code{\link{tar_load}()},
-\code{\link{tar_load_everything}()},
-\code{\link{tar_objects}()}
+Other storage:
+\code{\link[=tar_format]{tar_format()}},
+\code{\link[=tar_load]{tar_load()}},
+\code{\link[=tar_load_everything]{tar_load_everything()}},
+\code{\link[=tar_objects]{tar_objects()}}
 }
 \concept{storage}

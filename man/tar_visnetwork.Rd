@@ -263,8 +263,8 @@ tar_visnetwork(allow = starts_with("y")) # see also any_of()
 }
 }
 \seealso{
-Other visualize: 
-\code{\link{tar_glimpse}()},
-\code{\link{tar_mermaid}()}
+Other visualize:
+\code{\link[=tar_glimpse]{tar_glimpse()}},
+\code{\link[=tar_mermaid]{tar_mermaid()}}
 }
 \concept{visualize}

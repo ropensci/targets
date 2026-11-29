@@ -128,8 +128,8 @@ tar_meta(names = any_of("x"), fields = any_of("data"))
 }
 }
 \seealso{
-Other content-addressable storage: 
-\code{\link{tar_repository_cas}()},
-\code{\link{tar_repository_cas_local}()}
+Other content-addressable storage:
+\code{\link[=tar_repository_cas]{tar_repository_cas()}},
+\code{\link[=tar_repository_cas_local]{tar_repository_cas_local()}}
 }
 \concept{content-addressable storage}

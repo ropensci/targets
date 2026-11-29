@@ -78,12 +78,12 @@ tar_validate()
 }
 }
 \seealso{
-Other inspect: 
-\code{\link{tar_deps}()},
-\code{\link{tar_igraph}()},
-\code{\link{tar_manifest}()},
-\code{\link{tar_network}()},
-\code{\link{tar_outdated}()},
-\code{\link{tar_sitrep}()}
+Other inspect:
+\code{\link[=tar_deps]{tar_deps()}},
+\code{\link[=tar_igraph]{tar_igraph()}},
+\code{\link[=tar_manifest]{tar_manifest()}},
+\code{\link[=tar_network]{tar_network()}},
+\code{\link[=tar_outdated]{tar_outdated()}},
+\code{\link[=tar_sitrep]{tar_sitrep()}}
 }
 \concept{inspect}

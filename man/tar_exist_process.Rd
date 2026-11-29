@@ -31,10 +31,10 @@ To learn more about data storage in \code{targets}, visit
 tar_exist_process()
 }
 \seealso{
-Other existence: 
-\code{\link{tar_exist_meta}()},
-\code{\link{tar_exist_objects}()},
-\code{\link{tar_exist_progress}()},
-\code{\link{tar_exist_script}()}
+Other existence:
+\code{\link[=tar_exist_meta]{tar_exist_meta()}},
+\code{\link[=tar_exist_objects]{tar_exist_objects()}},
+\code{\link[=tar_exist_progress]{tar_exist_progress()}},
+\code{\link[=tar_exist_script]{tar_exist_script()}}
 }
 \concept{existence}

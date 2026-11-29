@@ -58,9 +58,9 @@ Useful for error handling in packages built on top of \code{targets}.
 try(tar_throw_validate("something is not valid"))
 }
 \seealso{
-Other utilities to extend targets: 
+Other utilities to extend targets:
 \code{\link{tar_assert}},
 \code{\link{tar_language}},
-\code{\link{tar_test}()}
+\code{\link[=tar_test]{tar_test()}}
 }
 \concept{utilities to extend targets}

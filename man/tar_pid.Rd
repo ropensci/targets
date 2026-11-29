@@ -50,8 +50,8 @@ tar_pid() # Different from the current PID.
 }
 }
 \seealso{
-Other data: 
-\code{\link{tar_crew}()},
-\code{\link{tar_process}()}
+Other data:
+\code{\link[=tar_crew]{tar_crew()}},
+\code{\link[=tar_process]{tar_process()}}
 }
 \concept{data}

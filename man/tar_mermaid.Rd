@@ -256,8 +256,8 @@ tar_mermaid()
 }
 }
 \seealso{
-Other visualize: 
-\code{\link{tar_glimpse}()},
-\code{\link{tar_visnetwork}()}
+Other visualize:
+\code{\link[=tar_glimpse]{tar_glimpse()}},
+\code{\link[=tar_visnetwork]{tar_visnetwork()}}
 }
 \concept{visualize}

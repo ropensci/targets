@@ -126,7 +126,7 @@ with the \code{depend} cue turned on.
 x <- tar_target(x, download_data(), cue = tar_cue(mode = "always"))
 }
 \seealso{
-Other targets: 
-\code{\link{tar_target}()}
+Other targets:
+\code{\link[=tar_target]{tar_target()}}
 }
 \concept{targets}

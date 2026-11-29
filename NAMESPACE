@@ -555,96 +555,124 @@ export(target_run_worker)
 export(use_targets)
 export(use_targets_rmd)
 importFrom(R6,R6Class)
-importFrom(base64url,base64_urldecode)
-importFrom(base64url,base64_urlencode)
-importFrom(callr,r)
-importFrom(callr,r_bg)
-importFrom(cli,ansi_show_cursor)
-importFrom(cli,ansi_strip)
-importFrom(cli,cli_alert)
-importFrom(cli,cli_alert_danger)
-importFrom(cli,cli_alert_info)
-importFrom(cli,cli_alert_success)
-importFrom(cli,cli_alert_warning)
-importFrom(cli,cli_end)
-importFrom(cli,cli_h1)
-importFrom(cli,cli_inform)
-importFrom(cli,cli_li)
-importFrom(cli,cli_progress_bar)
-importFrom(cli,cli_progress_done)
-importFrom(cli,cli_progress_update)
-importFrom(cli,cli_text)
-importFrom(cli,cli_ul)
-importFrom(cli,col_red)
-importFrom(cli,col_silver)
-importFrom(cli,is_dynamic_tty)
-importFrom(cli,make_spinner)
-importFrom(cli,pb_bar)
-importFrom(cli,pb_current)
-importFrom(cli,pb_total)
+importFrom(base64url,
+  base64_urldecode,
+  base64_urlencode
+)
+importFrom(callr,
+  r,
+  r_bg
+)
+importFrom(cli,
+  ansi_show_cursor,
+  ansi_strip,
+  cli_alert,
+  cli_alert_danger,
+  cli_alert_info,
+  cli_alert_success,
+  cli_alert_warning,
+  cli_end,
+  cli_h1,
+  cli_inform,
+  cli_li,
+  cli_progress_bar,
+  cli_progress_done,
+  cli_progress_update,
+  cli_text,
+  cli_ul,
+  col_red,
+  col_silver,
+  is_dynamic_tty,
+  make_spinner,
+  pb_bar,
+  pb_current,
+  pb_total
+)
 importFrom(codetools,findGlobals)
-importFrom(data.table,data.table)
-importFrom(data.table,fread)
-importFrom(data.table,fwrite)
-importFrom(data.table,rbindlist)
-importFrom(data.table,set)
-importFrom(data.table,transpose)
-importFrom(igraph,V)
-importFrom(igraph,adjacent_vertices)
-importFrom(igraph,as_edgelist)
-importFrom(igraph,gorder)
-importFrom(igraph,graph_from_data_frame)
-importFrom(igraph,igraph_opt)
-importFrom(igraph,igraph_options)
-importFrom(igraph,is_dag)
-importFrom(igraph,simplify)
-importFrom(igraph,topo_sort)
-importFrom(knitr,engine_output)
-importFrom(knitr,knit_engines)
-importFrom(prettyunits,pretty_bytes)
-importFrom(prettyunits,pretty_sec)
-importFrom(prettyunits,vague_dt)
-importFrom(ps,ps_create_time)
-importFrom(ps,ps_disk_partitions)
-importFrom(ps,ps_fs_mount_point)
-importFrom(ps,ps_handle)
-importFrom(rlang,abort)
-importFrom(rlang,as_function)
-importFrom(rlang,check_installed)
-importFrom(rlang,duplicate)
-importFrom(rlang,enquo)
-importFrom(rlang,inform)
-importFrom(rlang,is_installed)
-importFrom(rlang,quo_squash)
-importFrom(rlang,warn)
-importFrom(secretbase,shake256)
-importFrom(secretbase,siphash13)
-importFrom(stats,complete.cases)
-importFrom(stats,runif)
+importFrom(data.table,
+  data.table,
+  fread,
+  fwrite,
+  rbindlist,
+  set,
+  transpose
+)
+importFrom(igraph,
+  V,
+  adjacent_vertices,
+  as_edgelist,
+  gorder,
+  graph_from_data_frame,
+  igraph_opt,
+  igraph_options,
+  is_dag,
+  simplify,
+  topo_sort
+)
+importFrom(knitr,
+  engine_output,
+  knit_engines
+)
+importFrom(prettyunits,
+  pretty_bytes,
+  pretty_sec,
+  vague_dt
+)
+importFrom(ps,
+  ps_create_time,
+  ps_disk_partitions,
+  ps_fs_mount_point,
+  ps_handle
+)
+importFrom(rlang,
+  abort,
+  as_function,
+  check_installed,
+  duplicate,
+  enquo,
+  inform,
+  is_installed,
+  quo_squash,
+  warn
+)
+importFrom(secretbase,
+  shake256,
+  siphash13
+)
+importFrom(stats,
+  complete.cases,
+  runif
+)
 importFrom(tibble,as_tibble)
-importFrom(tidyselect,all_of)
-importFrom(tidyselect,any_of)
-importFrom(tidyselect,contains)
-importFrom(tidyselect,ends_with)
-importFrom(tidyselect,everything)
-importFrom(tidyselect,last_col)
-importFrom(tidyselect,matches)
-importFrom(tidyselect,num_range)
-importFrom(tidyselect,one_of)
-importFrom(tidyselect,starts_with)
+importFrom(tidyselect,
+  all_of,
+  any_of,
+  contains,
+  ends_with,
+  everything,
+  last_col,
+  matches,
+  num_range,
+  one_of,
+  starts_with
+)
 importFrom(tools,file_path_sans_ext)
-importFrom(utils,browseURL)
-importFrom(utils,capture.output)
-importFrom(utils,compareVersion)
-importFrom(utils,data)
-importFrom(utils,globalVariables)
-importFrom(utils,head)
-importFrom(utils,menu)
-importFrom(utils,packageVersion)
-importFrom(utils,stack)
-importFrom(utils,tail)
-importFrom(vctrs,vec_c)
-importFrom(vctrs,vec_rbind)
-importFrom(vctrs,vec_size)
-importFrom(vctrs,vec_slice)
+importFrom(utils,
+  browseURL,
+  capture.output,
+  compareVersion,
+  data,
+  globalVariables,
+  head,
+  menu,
+  packageVersion,
+  stack,
+  tail
+)
+importFrom(vctrs,
+  vec_c,
+  vec_rbind,
+  vec_size,
+  vec_slice
+)
 importFrom(yaml,read_yaml)

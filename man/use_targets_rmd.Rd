@@ -29,9 +29,9 @@ use_targets(open = FALSE)
 }
 }
 \seealso{
-Other help: 
-\code{\link{tar_reprex}()},
+Other help:
+\code{\link[=tar_reprex]{tar_reprex()}},
 \code{\link{targets-package}},
-\code{\link{use_targets}()}
+\code{\link[=use_targets]{use_targets()}}
 }
 \concept{help}

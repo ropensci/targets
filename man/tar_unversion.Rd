@@ -67,11 +67,11 @@ deleted, use \code{\link[=tar_meta_upload]{tar_meta_upload()}}.
 }
 
 \seealso{
-Other clean: 
-\code{\link{tar_delete}()},
-\code{\link{tar_destroy}()},
-\code{\link{tar_invalidate}()},
-\code{\link{tar_prune}()},
-\code{\link{tar_prune_list}()}
+Other clean:
+\code{\link[=tar_delete]{tar_delete()}},
+\code{\link[=tar_destroy]{tar_destroy()}},
+\code{\link[=tar_invalidate]{tar_invalidate()}},
+\code{\link[=tar_prune]{tar_prune()}},
+\code{\link[=tar_prune_list]{tar_prune_list()}}
 }
 \concept{clean}

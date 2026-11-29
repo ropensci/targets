@@ -108,9 +108,9 @@ if (requireNamespace("knitr", quietly = TRUE)) {
 \seealso{
 \url{https://books.ropensci.org/targets/literate-programming.html}
 
-Other Target Markdown: 
-\code{\link{tar_interactive}()},
-\code{\link{tar_noninteractive}()},
-\code{\link{tar_toggle}()}
+Other Target Markdown:
+\code{\link[=tar_interactive]{tar_interactive()}},
+\code{\link[=tar_noninteractive]{tar_noninteractive()}},
+\code{\link[=tar_toggle]{tar_toggle()}}
 }
 \concept{Target Markdown}

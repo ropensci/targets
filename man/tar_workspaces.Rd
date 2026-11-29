@@ -54,10 +54,10 @@ tar_workspaces(contains("x"))
 }
 }
 \seealso{
-Other debug: 
-\code{\link{tar_load_globals}()},
-\code{\link{tar_traceback}()},
-\code{\link{tar_workspace}()},
-\code{\link{tar_workspace_download}()}
+Other debug:
+\code{\link[=tar_load_globals]{tar_load_globals()}},
+\code{\link[=tar_traceback]{tar_traceback()}},
+\code{\link[=tar_workspace]{tar_workspace()}},
+\code{\link[=tar_workspace_download]{tar_workspace_download()}}
 }
 \concept{debug}

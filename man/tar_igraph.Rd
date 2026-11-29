@@ -86,12 +86,12 @@ if (identical(Sys.getenv("TAR_EXAMPLES"), "true")) { # for CRAN
 }
 }
 \seealso{
-Other inspect: 
-\code{\link{tar_deps}()},
-\code{\link{tar_manifest}()},
-\code{\link{tar_network}()},
-\code{\link{tar_outdated}()},
-\code{\link{tar_sitrep}()},
-\code{\link{tar_validate}()}
+Other inspect:
+\code{\link[=tar_deps]{tar_deps()}},
+\code{\link[=tar_manifest]{tar_manifest()}},
+\code{\link[=tar_network]{tar_network()}},
+\code{\link[=tar_outdated]{tar_outdated()}},
+\code{\link[=tar_sitrep]{tar_sitrep()}},
+\code{\link[=tar_validate]{tar_validate()}}
 }
 \concept{inspect}

@@ -93,9 +93,9 @@ tar_pattern(
 )
 }
 \seealso{
-Other branching: 
-\code{\link{tar_branch_index}()},
-\code{\link{tar_branch_names}()},
-\code{\link{tar_branches}()}
+Other branching:
+\code{\link[=tar_branch_index]{tar_branch_index()}},
+\code{\link[=tar_branch_names]{tar_branch_names()}},
+\code{\link[=tar_branches]{tar_branches()}}
 }
 \concept{branching}

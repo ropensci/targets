@@ -23,23 +23,23 @@ gets the pipeline unstuck by removing the \verb{_targets/meta/process} file.
 This allows the next call to \code{\link[=tar_make]{tar_make()}} to resume.
 }
 \seealso{
-Other utilities: 
-\code{\link{tar_active}()},
-\code{\link{tar_backoff}()},
-\code{\link{tar_call}()},
-\code{\link{tar_cancel}()},
-\code{\link{tar_definition}()},
-\code{\link{tar_described_as}()},
-\code{\link{tar_envir}()},
-\code{\link{tar_format_get}()},
-\code{\link{tar_group}()},
-\code{\link{tar_name}()},
-\code{\link{tar_path}()},
-\code{\link{tar_path_script}()},
-\code{\link{tar_path_script_support}()},
-\code{\link{tar_path_store}()},
-\code{\link{tar_path_target}()},
-\code{\link{tar_source}()},
-\code{\link{tar_store}()}
+Other utilities:
+\code{\link[=tar_active]{tar_active()}},
+\code{\link[=tar_backoff]{tar_backoff()}},
+\code{\link[=tar_call]{tar_call()}},
+\code{\link[=tar_cancel]{tar_cancel()}},
+\code{\link[=tar_definition]{tar_definition()}},
+\code{\link[=tar_described_as]{tar_described_as()}},
+\code{\link[=tar_envir]{tar_envir()}},
+\code{\link[=tar_format_get]{tar_format_get()}},
+\code{\link[=tar_group]{tar_group()}},
+\code{\link[=tar_name]{tar_name()}},
+\code{\link[=tar_path]{tar_path()}},
+\code{\link[=tar_path_script]{tar_path_script()}},
+\code{\link[=tar_path_script_support]{tar_path_script_support()}},
+\code{\link[=tar_path_store]{tar_path_store()}},
+\code{\link[=tar_path_target]{tar_path_target()}},
+\code{\link[=tar_source]{tar_source()}},
+\code{\link[=tar_store]{tar_store()}}
 }
 \concept{utilities}

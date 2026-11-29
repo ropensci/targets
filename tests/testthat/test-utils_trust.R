@@ -29,6 +29,36 @@ tar_test("reading custom format targets asks for trust", {
   expect_equal(custom, 2L)
 })
 
+tar_test("trust check follows children when branch parent is missing", {
+  skip_if(interactive())
+  skip_cran()
+  tar_script({
+    format <- tar_format(
+      read = function(path) readRDS(path),
+      write = function(object, path) saveRDS(object, path)
+    )
+    list(
+      tar_target(plain, c(1L, 2L)),
+      tar_target(branched, plain, pattern = map(plain), format = format)
+    )
+  })
+  tar_make(callr_function = NULL)
+  restore <- mock_outside_check()
+  on.exit(restore(), add = TRUE)
+  meta <- tar_meta()
+  meta$parent[meta$type == "branch"] <- NA_character_
+  meta$format[meta$name == "branched"] <- "rds"
+  Sys.setenv(TAR_ASK = "true")
+  expect_error(
+    tar_read(branched, meta = meta),
+    class = "tar_condition_run"
+  )
+  expect_error(
+    tar_load(branched, meta = meta),
+    class = "tar_condition_run"
+  )
+})
+
 tar_test("reading CAS targets asks for trust", {
   skip_if(interactive())
   skip_cran()

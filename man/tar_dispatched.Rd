@@ -51,17 +51,17 @@ tar_dispatched(starts_with("y_")) # see also any_of()
 }
 }
 \seealso{
-Other progress: 
-\code{\link{tar_canceled}()},
-\code{\link{tar_completed}()},
-\code{\link{tar_errored}()},
-\code{\link{tar_poll}()},
-\code{\link{tar_progress}()},
-\code{\link{tar_progress_branches}()},
-\code{\link{tar_progress_summary}()},
-\code{\link{tar_skipped}()},
-\code{\link{tar_watch}()},
-\code{\link{tar_watch_server}()},
-\code{\link{tar_watch_ui}()}
+Other progress:
+\code{\link[=tar_canceled]{tar_canceled()}},
+\code{\link[=tar_completed]{tar_completed()}},
+\code{\link[=tar_errored]{tar_errored()}},
+\code{\link[=tar_poll]{tar_poll()}},
+\code{\link[=tar_progress]{tar_progress()}},
+\code{\link[=tar_progress_branches]{tar_progress_branches()}},
+\code{\link[=tar_progress_summary]{tar_progress_summary()}},
+\code{\link[=tar_skipped]{tar_skipped()}},
+\code{\link[=tar_watch]{tar_watch()}},
+\code{\link[=tar_watch_server]{tar_watch_server()}},
+\code{\link[=tar_watch_ui]{tar_watch_ui()}}
 }
 \concept{progress}

@@ -176,11 +176,11 @@ print(file.exists("_targets")) # Should be FALSE.
 }
 }
 \seealso{
-Other clean: 
-\code{\link{tar_delete}()},
-\code{\link{tar_invalidate}()},
-\code{\link{tar_prune}()},
-\code{\link{tar_prune_list}()},
-\code{\link{tar_unversion}()}
+Other clean:
+\code{\link[=tar_delete]{tar_delete()}},
+\code{\link[=tar_invalidate]{tar_invalidate()}},
+\code{\link[=tar_prune]{tar_prune()}},
+\code{\link[=tar_prune_list]{tar_prune_list()}},
+\code{\link[=tar_unversion]{tar_unversion()}}
 }
 \concept{clean}

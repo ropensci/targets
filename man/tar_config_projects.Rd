@@ -78,16 +78,16 @@ tar_config_set(store = "my_store_b", config = yaml, project = "project_b")
 tar_config_projects(config = yaml)
 }
 \seealso{
-Other configuration: 
-\code{\link{tar_config_get}()},
-\code{\link{tar_config_set}()},
-\code{\link{tar_config_unset}()},
-\code{\link{tar_config_yaml}()},
-\code{\link{tar_envvars}()},
-\code{\link{tar_option_get}()},
-\code{\link{tar_option_reset}()},
-\code{\link{tar_option_set}()},
-\code{\link{tar_option_unset}()},
-\code{\link{tar_option_with}()}
+Other configuration:
+\code{\link[=tar_config_get]{tar_config_get()}},
+\code{\link[=tar_config_set]{tar_config_set()}},
+\code{\link[=tar_config_unset]{tar_config_unset()}},
+\code{\link[=tar_config_yaml]{tar_config_yaml()}},
+\code{\link[=tar_envvars]{tar_envvars()}},
+\code{\link[=tar_option_get]{tar_option_get()}},
+\code{\link[=tar_option_reset]{tar_option_reset()}},
+\code{\link[=tar_option_set]{tar_option_set()}},
+\code{\link[=tar_option_unset]{tar_option_unset()}},
+\code{\link[=tar_option_with]{tar_option_with()}}
 }
 \concept{configuration}

@@ -91,8 +91,8 @@ tar_make()
 }
 }
 \seealso{
-Other time: 
-\code{\link{tar_newer}()},
-\code{\link{tar_older}()}
+Other time:
+\code{\link[=tar_newer]{tar_newer()}},
+\code{\link[=tar_older]{tar_older()}}
 }
 \concept{time}

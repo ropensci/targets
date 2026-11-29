@@ -1,6 +1,6 @@
 # targets development version
 
-
+* The data store trust check in `tar_read()` and `tar_load()` now also follows the `children` field of patterns, so branches with a missing `parent` in the metadata still trigger it (#1602).
 
 # targets 1.12.1
 

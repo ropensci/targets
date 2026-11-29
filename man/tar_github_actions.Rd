@@ -56,10 +56,10 @@ Subsequent runs will only recompute the outdated targets.
 tar_github_actions(tempfile())
 }
 \seealso{
-Other scripts: 
-\code{\link{tar_edit}()},
-\code{\link{tar_helper}()},
-\code{\link{tar_renv}()},
-\code{\link{tar_script}()}
+Other scripts:
+\code{\link[=tar_edit]{tar_edit()}},
+\code{\link[=tar_helper]{tar_helper()}},
+\code{\link[=tar_renv]{tar_renv()}},
+\code{\link[=tar_script]{tar_script()}}
 }
 \concept{scripts}

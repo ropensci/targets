@@ -72,19 +72,19 @@ tar_target(
 )
 }
 \seealso{
-Other resources: 
-\code{\link{tar_resources}()},
-\code{\link{tar_resources_aws}()},
-\code{\link{tar_resources_clustermq}()},
-\code{\link{tar_resources_crew}()},
-\code{\link{tar_resources_feather}()},
-\code{\link{tar_resources_fst}()},
-\code{\link{tar_resources_future}()},
-\code{\link{tar_resources_gcp}()},
-\code{\link{tar_resources_network}()},
-\code{\link{tar_resources_parquet}()},
-\code{\link{tar_resources_qs}()},
-\code{\link{tar_resources_repository_cas}()},
-\code{\link{tar_resources_url}()}
+Other resources:
+\code{\link[=tar_resources]{tar_resources()}},
+\code{\link[=tar_resources_aws]{tar_resources_aws()}},
+\code{\link[=tar_resources_clustermq]{tar_resources_clustermq()}},
+\code{\link[=tar_resources_crew]{tar_resources_crew()}},
+\code{\link[=tar_resources_feather]{tar_resources_feather()}},
+\code{\link[=tar_resources_fst]{tar_resources_fst()}},
+\code{\link[=tar_resources_future]{tar_resources_future()}},
+\code{\link[=tar_resources_gcp]{tar_resources_gcp()}},
+\code{\link[=tar_resources_network]{tar_resources_network()}},
+\code{\link[=tar_resources_parquet]{tar_resources_parquet()}},
+\code{\link[=tar_resources_qs]{tar_resources_qs()}},
+\code{\link[=tar_resources_repository_cas]{tar_resources_repository_cas()}},
+\code{\link[=tar_resources_url]{tar_resources_url()}}
 }
 \concept{resources}

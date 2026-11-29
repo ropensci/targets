@@ -138,10 +138,10 @@ tar_option_reset()
 \seealso{
 \url{https://rstudio.github.io/renv/articles/renv.html}
 
-Other scripts: 
-\code{\link{tar_edit}()},
-\code{\link{tar_github_actions}()},
-\code{\link{tar_helper}()},
-\code{\link{tar_script}()}
+Other scripts:
+\code{\link[=tar_edit]{tar_edit()}},
+\code{\link[=tar_github_actions]{tar_github_actions()}},
+\code{\link[=tar_helper]{tar_helper()}},
+\code{\link[=tar_script]{tar_script()}}
 }
 \concept{scripts}

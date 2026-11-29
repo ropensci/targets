@@ -28,9 +28,9 @@ to learn about Target Markdown and interactive mode.
 tar_interactive(message("In interactive mode."))
 }
 \seealso{
-Other Target Markdown: 
-\code{\link{tar_engine_knitr}()},
-\code{\link{tar_noninteractive}()},
-\code{\link{tar_toggle}()}
+Other Target Markdown:
+\code{\link[=tar_engine_knitr]{tar_engine_knitr()}},
+\code{\link[=tar_noninteractive]{tar_noninteractive()}},
+\code{\link[=tar_toggle]{tar_toggle()}}
 }
 \concept{Target Markdown}

@@ -67,10 +67,10 @@ tar_traceback(y, characters = 60)
 }
 }
 \seealso{
-Other debug: 
-\code{\link{tar_load_globals}()},
-\code{\link{tar_workspace}()},
-\code{\link{tar_workspace_download}()},
-\code{\link{tar_workspaces}()}
+Other debug:
+\code{\link[=tar_load_globals]{tar_load_globals()}},
+\code{\link[=tar_workspace]{tar_workspace()}},
+\code{\link[=tar_workspace_download]{tar_workspace_download()}},
+\code{\link[=tar_workspaces]{tar_workspaces()}}
 }
 \concept{debug}

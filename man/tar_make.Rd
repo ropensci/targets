@@ -254,8 +254,8 @@ tar_make()
 }
 }
 \seealso{
-Other pipeline: 
-\code{\link{tar_make_clustermq}()},
-\code{\link{tar_make_future}()}
+Other pipeline:
+\code{\link[=tar_make_clustermq]{tar_make_clustermq()}},
+\code{\link[=tar_make_future]{tar_make_future()}}
 }
 \concept{pipeline}

@@ -17,9 +17,9 @@ borrows from GNU Make (2015, ISBN:978-9881443519)
 and \code{drake} (2018, \doi{doi:10.21105/joss.00550}).
 }
 \seealso{
-Other help: 
-\code{\link{tar_reprex}()},
-\code{\link{use_targets}()},
-\code{\link{use_targets_rmd}()}
+Other help:
+\code{\link[=tar_reprex]{tar_reprex()}},
+\code{\link[=use_targets]{use_targets()}},
+\code{\link[=use_targets_rmd]{use_targets_rmd()}}
 }
 \concept{help}

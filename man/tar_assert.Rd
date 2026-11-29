@@ -171,9 +171,9 @@ tar_assert_chr("123")
 try(tar_assert_chr(123))
 }
 \seealso{
-Other utilities to extend targets: 
+Other utilities to extend targets:
 \code{\link{tar_condition}},
 \code{\link{tar_language}},
-\code{\link{tar_test}()}
+\code{\link[=tar_test]{tar_test()}}
 }
 \concept{utilities to extend targets}

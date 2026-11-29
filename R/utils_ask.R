@@ -96,6 +96,10 @@ tar_assert_trust_meta <- function(meta, names, store) {
   if ("parent" %in% colnames(meta)) {
     rows <- rows | (meta$parent %in% names)
   }
+  if ("children" %in% colnames(meta)) {
+    children <- unlist(meta$children[meta$name %in% names])
+    rows <- rows | (meta$name %in% children)
+  }
   if (tar_meta_has_custom_code(meta[rows, , drop = FALSE])) {
     tar_assert_trust_store(store)
   }

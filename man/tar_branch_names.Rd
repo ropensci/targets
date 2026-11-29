@@ -48,9 +48,9 @@ tar_branch_names(z, c(2, 3))
 }
 }
 \seealso{
-Other branching: 
-\code{\link{tar_branch_index}()},
-\code{\link{tar_branches}()},
-\code{\link{tar_pattern}()}
+Other branching:
+\code{\link[=tar_branch_index]{tar_branch_index()}},
+\code{\link[=tar_branches]{tar_branches()}},
+\code{\link[=tar_pattern]{tar_pattern()}}
 }
 \concept{branching}

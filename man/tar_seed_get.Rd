@@ -85,8 +85,8 @@ with emphasis on GPUs. Mathematics and Computers in Simulation,
 }
 }
 \seealso{
-Other pseudo-random number generation: 
-\code{\link{tar_seed_create}()},
-\code{\link{tar_seed_set}()}
+Other pseudo-random number generation:
+\code{\link[=tar_seed_create]{tar_seed_create()}},
+\code{\link[=tar_seed_set]{tar_seed_set()}}
 }
 \concept{pseudo-random number generation}

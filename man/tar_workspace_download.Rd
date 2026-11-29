@@ -81,10 +81,10 @@ tar_workspace(x)
 }
 }
 \seealso{
-Other debug: 
-\code{\link{tar_load_globals}()},
-\code{\link{tar_traceback}()},
-\code{\link{tar_workspace}()},
-\code{\link{tar_workspaces}()}
+Other debug:
+\code{\link[=tar_load_globals]{tar_load_globals()}},
+\code{\link[=tar_traceback]{tar_traceback()}},
+\code{\link[=tar_workspace]{tar_workspace()}},
+\code{\link[=tar_workspaces]{tar_workspaces()}}
 }
 \concept{debug}

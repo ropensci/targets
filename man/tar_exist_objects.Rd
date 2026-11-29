@@ -48,10 +48,10 @@ selected.
 tar_exist_objects(c("target1", "target2"))
 }
 \seealso{
-Other existence: 
-\code{\link{tar_exist_meta}()},
-\code{\link{tar_exist_process}()},
-\code{\link{tar_exist_progress}()},
-\code{\link{tar_exist_script}()}
+Other existence:
+\code{\link[=tar_exist_meta]{tar_exist_meta()}},
+\code{\link[=tar_exist_process]{tar_exist_process()}},
+\code{\link[=tar_exist_progress]{tar_exist_progress()}},
+\code{\link[=tar_exist_script]{tar_exist_script()}}
 }
 \concept{existence}

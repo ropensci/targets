@@ -66,8 +66,8 @@ tar_process(pid)
 }
 }
 \seealso{
-Other data: 
-\code{\link{tar_pid}()},
-\code{\link{tar_process}()}
+Other data:
+\code{\link[=tar_pid]{tar_pid()}},
+\code{\link[=tar_process]{tar_process()}}
 }
 \concept{data}

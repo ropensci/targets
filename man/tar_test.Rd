@@ -34,7 +34,7 @@ exists("testing_variable_cafecfcb")
 file.exists("only_exists_in_tar_test")
 }
 \seealso{
-Other utilities to extend targets: 
+Other utilities to extend targets:
 \code{\link{tar_assert}},
 \code{\link{tar_condition}},
 \code{\link{tar_language}}

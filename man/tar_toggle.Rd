@@ -33,9 +33,9 @@ tar_toggle(
 )
 }
 \seealso{
-Other Target Markdown: 
-\code{\link{tar_engine_knitr}()},
-\code{\link{tar_interactive}()},
-\code{\link{tar_noninteractive}()}
+Other Target Markdown:
+\code{\link[=tar_engine_knitr]{tar_engine_knitr()}},
+\code{\link[=tar_interactive]{tar_interactive()}},
+\code{\link[=tar_noninteractive]{tar_noninteractive()}}
 }
 \concept{Target Markdown}

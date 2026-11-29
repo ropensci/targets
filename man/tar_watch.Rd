@@ -146,8 +146,10 @@ If the child process runs with the \code{--slave} option (the default),
 then the commands are not echoed and will not be shown
 in the standard output. Also note that you need to call \code{print()}
 explicitly to show the output of the command(s).
-IF \code{NULL} (the default), then standard output is not returned, but
-it is recorded and included in the error object if an error happens.}
+IF \code{NULL}, then standard output is not returned, but
+it is recorded and included in the error object if an error happens.
+Various special values for this argument such as \code{"|"} are explained
+in the \code{stdout} argument of \link[processx:process]{processx::process}.}
 
 \item{stderr}{The name of the file the standard error of
 the child R process will be written to.
@@ -156,8 +158,10 @@ error. If nothing was sent to the standard error, then this file
 will be empty. This argument can be the same file as \code{stdout},
 in which case they will be correctly interleaved. If this is the
 string \code{"2>&1"}, then standard error is redirected to standard output.
-IF \code{NULL} (the default), then standard output is not returned, but
-it is recorded and included in the error object if an error happens.}
+IF \code{NULL}, then standard output is not returned, but
+it is recorded and included in the error object if an error happens.
+Various special values for this argument such as \code{"|"} are explained
+in the \code{stdout} argument of \link[processx:process]{processx::process}.}
 
 \item{title}{Character of length 1, title of the UI.}
 
@@ -203,17 +207,17 @@ tar_make()
 }
 }
 \seealso{
-Other progress: 
-\code{\link{tar_canceled}()},
-\code{\link{tar_completed}()},
-\code{\link{tar_dispatched}()},
-\code{\link{tar_errored}()},
-\code{\link{tar_poll}()},
-\code{\link{tar_progress}()},
-\code{\link{tar_progress_branches}()},
-\code{\link{tar_progress_summary}()},
-\code{\link{tar_skipped}()},
-\code{\link{tar_watch_server}()},
-\code{\link{tar_watch_ui}()}
+Other progress:
+\code{\link[=tar_canceled]{tar_canceled()}},
+\code{\link[=tar_completed]{tar_completed()}},
+\code{\link[=tar_dispatched]{tar_dispatched()}},
+\code{\link[=tar_errored]{tar_errored()}},
+\code{\link[=tar_poll]{tar_poll()}},
+\code{\link[=tar_progress]{tar_progress()}},
+\code{\link[=tar_progress_branches]{tar_progress_branches()}},
+\code{\link[=tar_progress_summary]{tar_progress_summary()}},
+\code{\link[=tar_skipped]{tar_skipped()}},
+\code{\link[=tar_watch_server]{tar_watch_server()}},
+\code{\link[=tar_watch_ui]{tar_watch_ui()}}
 }
 \concept{progress}

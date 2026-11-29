@@ -187,10 +187,10 @@ ls() # Has "y1", "y2", and "z".
 }
 }
 \seealso{
-Other storage: 
-\code{\link{tar_format}()},
-\code{\link{tar_load_everything}()},
-\code{\link{tar_objects}()},
-\code{\link{tar_read}()}
+Other storage:
+\code{\link[=tar_format]{tar_format()}},
+\code{\link[=tar_load_everything]{tar_load_everything()}},
+\code{\link[=tar_objects]{tar_objects()}},
+\code{\link[=tar_read]{tar_read()}}
 }
 \concept{storage}

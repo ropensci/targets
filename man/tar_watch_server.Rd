@@ -58,17 +58,17 @@ Use \code{\link[=tar_watch_ui]{tar_watch_ui()}} and \code{tar_watch_server()}
 to include \code{\link[=tar_watch]{tar_watch()}} as a Shiny module in an app.
 }
 \seealso{
-Other progress: 
-\code{\link{tar_canceled}()},
-\code{\link{tar_completed}()},
-\code{\link{tar_dispatched}()},
-\code{\link{tar_errored}()},
-\code{\link{tar_poll}()},
-\code{\link{tar_progress}()},
-\code{\link{tar_progress_branches}()},
-\code{\link{tar_progress_summary}()},
-\code{\link{tar_skipped}()},
-\code{\link{tar_watch}()},
-\code{\link{tar_watch_ui}()}
+Other progress:
+\code{\link[=tar_canceled]{tar_canceled()}},
+\code{\link[=tar_completed]{tar_completed()}},
+\code{\link[=tar_dispatched]{tar_dispatched()}},
+\code{\link[=tar_errored]{tar_errored()}},
+\code{\link[=tar_poll]{tar_poll()}},
+\code{\link[=tar_progress]{tar_progress()}},
+\code{\link[=tar_progress_branches]{tar_progress_branches()}},
+\code{\link[=tar_progress_summary]{tar_progress_summary()}},
+\code{\link[=tar_skipped]{tar_skipped()}},
+\code{\link[=tar_watch]{tar_watch()}},
+\code{\link[=tar_watch_ui]{tar_watch_ui()}}
 }
 \concept{progress}

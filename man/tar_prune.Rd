@@ -169,11 +169,11 @@ tar_prune()
 \seealso{
 tar_prune_inspect
 
-Other clean: 
-\code{\link{tar_delete}()},
-\code{\link{tar_destroy}()},
-\code{\link{tar_invalidate}()},
-\code{\link{tar_prune_list}()},
-\code{\link{tar_unversion}()}
+Other clean:
+\code{\link[=tar_delete]{tar_delete()}},
+\code{\link[=tar_destroy]{tar_destroy()}},
+\code{\link[=tar_invalidate]{tar_invalidate()}},
+\code{\link[=tar_prune_list]{tar_prune_list()}},
+\code{\link[=tar_unversion]{tar_unversion()}}
 }
 \concept{clean}

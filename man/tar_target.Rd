@@ -514,7 +514,7 @@ tar_option_reset()
 }
 }
 \seealso{
-Other targets: 
-\code{\link{tar_cue}()}
+Other targets:
+\code{\link[=tar_cue]{tar_cue()}}
 }
 \concept{targets}

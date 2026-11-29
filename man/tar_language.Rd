@@ -59,9 +59,9 @@ some special guardrails around \code{NULL} inputs.
 tar_deparse_language(quote(run_model()))
 }
 \seealso{
-Other utilities to extend targets: 
+Other utilities to extend targets:
 \code{\link{tar_assert}},
 \code{\link{tar_condition}},
-\code{\link{tar_test}()}
+\code{\link[=tar_test]{tar_test()}}
 }
 \concept{utilities to extend targets}

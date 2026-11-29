@@ -53,10 +53,10 @@ tar_helper(path, x <- !!y)
 writeLines(readLines(path))
 }
 \seealso{
-Other scripts: 
-\code{\link{tar_edit}()},
-\code{\link{tar_github_actions}()},
-\code{\link{tar_renv}()},
-\code{\link{tar_script}()}
+Other scripts:
+\code{\link[=tar_edit]{tar_edit()}},
+\code{\link[=tar_github_actions]{tar_github_actions()}},
+\code{\link[=tar_renv]{tar_renv()}},
+\code{\link[=tar_script]{tar_script()}}
 }
 \concept{scripts}

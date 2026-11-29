@@ -131,11 +131,11 @@ tar_make() # y1 and y2 rerun but return the same values, so z is up to date.
 }
 }
 \seealso{
-Other clean: 
-\code{\link{tar_destroy}()},
-\code{\link{tar_invalidate}()},
-\code{\link{tar_prune}()},
-\code{\link{tar_prune_list}()},
-\code{\link{tar_unversion}()}
+Other clean:
+\code{\link[=tar_destroy]{tar_destroy()}},
+\code{\link[=tar_invalidate]{tar_invalidate()}},
+\code{\link[=tar_prune]{tar_prune()}},
+\code{\link[=tar_prune_list]{tar_prune_list()}},
+\code{\link[=tar_unversion]{tar_unversion()}}
 }
 \concept{clean}

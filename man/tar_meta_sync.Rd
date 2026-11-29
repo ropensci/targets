@@ -96,10 +96,10 @@ tar_meta_sync()
 }
 }
 \seealso{
-Other metadata: 
-\code{\link{tar_meta}()},
-\code{\link{tar_meta_delete}()},
-\code{\link{tar_meta_download}()},
-\code{\link{tar_meta_upload}()}
+Other metadata:
+\code{\link[=tar_meta]{tar_meta()}},
+\code{\link[=tar_meta_delete]{tar_meta_delete()}},
+\code{\link[=tar_meta_download]{tar_meta_download()}},
+\code{\link[=tar_meta_upload]{tar_meta_upload()}}
 }
 \concept{metadata}
